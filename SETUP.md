@@ -55,6 +55,34 @@ Keep it off if you cannot reliably ensure no occupants, pets or keys are inside;
 
 To stop: dashboard Pause, turn off script trigger or LIVE=no, and set both approval switches to no with redeployment for durable disable. An in-flight command may already have been dispatched. To disconnect: Pause then Disconnect Kia (confirm box), disable trigger and revoke/delete your own integration resources as desired. History stays until you delete it/Redis. Do not delete or alter the Kia account itself.
 
+## 9. Add AutoLock to your phone (optional)
+
+Once your own dashboard has been deployed, open its production HTTPS dashboard URL (not the GitHub source page, a preview deployment, or the webhook URL). You can do this at any point, including demo mode. An icon opens the same private dashboard; it does not change auto-lock permissions or background automation.
+
+### Android (Google Chrome)
+
+1. Open Chrome on your phone and go to your own AutoLock dashboard.
+2. Tap the three-dot menu next to the address bar.
+3. Choose **Add to Home screen** or **Install and create shortcut** (the label varies by Chrome version).
+4. Choose **Create shortcut**, or **Install** if Chrome offers that option. Name it **Telluride AutoLock** if prompted.
+5. Tap **Add** or **Install** and confirm any launcher prompt.
+6. Tap the new icon on your home screen to open your dashboard.
+
+[Google's official instructions](https://support.google.com/chrome/answer/15085120?co=GENIE.Platform%3DAndroid&hl=en)
+
+### iPhone (Safari)
+
+1. Open Safari and navigate to your own AutoLock dashboard.
+2. Tap the **Share** icon (square with an arrow pointing up); some Safari layouts place it under the page menu.
+3. Scroll to **Add to Home Screen**. If missing, use **Edit Actions** to add it.
+4. Name the icon **Telluride AutoLock**. Turn on **Open as Web App** if that option is shown.
+5. Tap **Add**.
+6. Tap your new home-screen icon to open the dashboard.
+
+[Apple's official instructions](https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios)
+
+The home-screen shortcut is not a native App Store or Google Play app. Some browser versions show the ordinary browser address bar; others open websites in a standalone window. No additional permissions, account sharing or app-store fees are required to add the shortcut. Keep dashboard authentication enabled, use a locked phone, and do not put passwords or webhook secrets in the URL. You may need to sign in separately or again when the session expires. The dashboard requires internet access and the cloud automation works even when the shortcut is closed.
+
 ## References
 - https://github.com/Hyundai-Kia-Connect/hyundai_kia_connect_api
 - https://vercel.com/docs/frameworks/backend/flask
