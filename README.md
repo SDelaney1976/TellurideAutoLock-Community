@@ -18,6 +18,10 @@ Include the link to the repository with that prompt. No need to recreate the app
 - Fresh status checks, atomic cooldown and event deduplication. No unlock, remote start or location control.
 - No need to leave a computer or phone running. No ChatGPT or AI API calls after deployment.
 
+## Add AutoLock to your phone
+
+Open your own deployed dashboard on your Android phone or iPhone and add its home-screen icon. You do not need to install a separate native app or visit an app store. See [phone setup instructions](SETUP.md#9-add-autolock-to-your-phone-optional) for Android and iPhone.
+
 ## Important limitations
 
 Kia Connect is unofficially accessed using the open-source [hyundai_kia_connect_api](https://github.com/Hyundai-Kia-Connect/hyundai_kia_connect_api) pinned at 5.2.1. The personal reference used a US 2027 Telluride. Compatibility may change. Review applicable Kia terms before enrolling. This release's automated tests use fake vehicles; the community changes have not been tested against a real vehicle.
