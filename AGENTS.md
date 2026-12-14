@@ -8,4 +8,6 @@ Follow the order in SETUP.md: demo; private Redis; read-only Kia enrollment; act
 
 The Apps Script supports direct Gmail alerts and a narrow redirection path only if original sender, timestamp and trusted authentication survive. Review Gmail Show original on a genuine message. The script's authentication header pattern is an extra signal, not a complete guarantee of origin. Never blindly enable LIVE based solely on a From address. Keep unrelated messages and do not forward OTPs.
 
+Offer the optional Android/iPhone home-screen shortcut instructions in SETUP.md; use the owner's own HTTPS dashboard URL, never a shared URL, secret, or webhook. Do not imply that a native app or app-store installation is required.
+
 Finish by confirming the owner's own dashboard URL, exact test results, pause and disconnect instructions, and remaining unverified steps. Do not claim a physical lock if only command accepted is reported.
