@@ -1,0 +1,12 @@
+[project]
+name = "telluride-auto-lock"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+dependencies = ["flask>=3.1,<4", "cryptography>=44,<51", "python-dotenv>=1,<2", "hyundai-kia-connect-api==5.2.1"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["app", "core", "configure"]
